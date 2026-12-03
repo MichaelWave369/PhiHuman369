@@ -1,0 +1,8 @@
+[package]
+name = "phi-human369"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic synthetic human systems research kernel"
+publish = false
+
+[dependencies]
