@@ -1,6 +1,8 @@
 //! Synthetic research model. No variable is a clinical measurement.
 #![forbid(unsafe_code)]
 
+pub mod cellular;
+
 /// A normalized synthetic state. Each component is bounded to 0..=1000.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct State {
