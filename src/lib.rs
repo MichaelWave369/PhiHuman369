@@ -2,6 +2,7 @@
 #![forbid(unsafe_code)]
 
 pub mod cellular;
+pub mod homeostasis;
 
 /// A normalized synthetic state. Each component is bounded to 0..=1000.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

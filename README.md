@@ -30,3 +30,13 @@ cargo run --locked --example cellular -- baseline
 ```
 
 Nine synthetic cells exchange bounded signals over a ring, receive energy from a shared reservoir and record offered, accepted, rejected, consumed and unmet energy per tick. The coupled organism receives cell-derived nutrition and stress proxies, and prior cardiac activation influences cellular demand. R0.1 CLI behavior is preserved. See [model specification and provenance](docs/cellular-model.md). These are invented normalized quantities, not measured cell biology.
+
+## R0.3 homeostasis laboratory
+
+```sh
+cargo run --locked --example homeostasis -- baseline
+cargo run --locked --example homeostasis -- hypoxia
+cargo run --locked --example homeostasis -- heat
+```
+
+A closed-loop synthetic organ layer adds bounded oxygen and waste stores, ventilation, perfusion, thermal regulation and endocrine-like stress signaling. It couples to the existing cellular network through oxygen delivery and thermal/endocrine stress proxies. CSV includes per-tick resource accounting and actuator state. Disturbances occur during ticks 11–70, then the environment returns to baseline until tick 150. See [model and provenance](docs/homeostasis-model.md). These are abstract research variables, not clinical quantities or predictions.
