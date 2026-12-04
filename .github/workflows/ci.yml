@@ -17,3 +17,5 @@ jobs:
       - run: cargo +stable test --locked
       - run: cargo +stable test --locked --release
       - run: cargo +stable run --locked --example cellular -- challenge
+      - run: cargo +stable run --locked --example homeostasis -- hypoxia
+      - run: cargo +stable run --locked --example homeostasis -- heat
